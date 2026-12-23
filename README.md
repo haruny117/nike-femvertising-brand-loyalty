@@ -86,8 +86,8 @@ Built for the *Research Methods* course at Istanbul University (Business Adminis
 | **Reliability** | All three scales highly reliable (Cronbach's α = 0.954 / 0.948 / 0.967) |
 | **Validity** | Each scale is unidimensional (KMO > 0.93, all factor loadings > 0.73) |
 | **Model fit** | Femvertising + Brand Image explain **55.3%** of the variance in loyalty (R² = 0.553, F(2, 254) = 156.9, p < 0.001) |
-| **H2** ✅ | Femvertising perception → Brand loyalty (β = 0.191, p = 0.004) |
-| **H3** ✅ | Brand image → Brand loyalty (β = 0.585, p < 0.001) |
+| **H1** ✅ | Femvertising perception → Brand loyalty (β = 0.191, p = 0.004) |
+| **H2** ✅ | Brand image → Brand loyalty (β = 0.585, p < 0.001) |
 | **Gender** | Women scored significantly higher than men on all three scales (largest gap: femvertising, d = 0.55) |
 
 **Takeaway:** Brand image is the main driver of loyalty, with an effect roughly **3× stronger** than femvertising perception. Femvertising still has a significant effect of its own, even after controlling for brand image.
