@@ -1,0 +1,15 @@
+# Sanal ortam (90+ MB, herkes kendi bilgisayarında kurar)
+.venv/
+
+# Ham anket verisi: ad-soyad ve zaman damgası içerir, ASLA yüklenmez
+Nike veri ilk hali.xlsx
+
+# Jupyter / Python geçici dosyaları
+.ipynb_checkpoints/
+__pycache__/
+
+# Excel açıkken oluşan kilit dosyaları
+~$*.xlsx
+
+# Anonimleştirme script'i (yerelde kalsın)
+anonimlestir.py
